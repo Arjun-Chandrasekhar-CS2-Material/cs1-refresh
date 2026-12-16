@@ -1,15 +1,16 @@
 plugins {
-    id  'java'
+    id 'java'
 }
- 
+
 repositories {
     mavenCentral()
 }
- 
+
 dependencies {
-    testImplementation('org.junit.jupiter:junit-jupiter:5.8.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.8.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
- 
+
 test {
     useJUnitPlatform()
     testLogging {
@@ -22,5 +23,5 @@ jar {
     manifest {
         attributes 'Main-Class': 'refresh.Refresh'
     }
-    archiveFileName="CS2Lab1-Refresh.jar"
+    archiveFileName = "CS2Lab1-Refresh.jar"
 }
