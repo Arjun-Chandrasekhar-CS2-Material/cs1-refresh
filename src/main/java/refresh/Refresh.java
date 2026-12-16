@@ -52,6 +52,7 @@ public class Refresh {
      * @return sum of x and y
      */
     public static double exercise6(double x, double y) {
+        return 0;
     }
 
     /**
